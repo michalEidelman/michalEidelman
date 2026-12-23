@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 -->
 
 ### Hi there, I'm Michal
-I'm a final-year B.Sc. Computer Science student at the **Technion**, concurrently pursuing a Teaching Certificate in CS. 
+I'm a third-year B.Sc. Computer Science student at the **Technion**, concurrently pursuing a Teaching Certificate in CS. 
 I'm passionate about **C/C++, Low-Level Systems, and Networking**.
 Alongside my love for systems engineering, I actively teach and develop CS and robotics curricula. 
 My goal is to find creative ways to make complex hardware-software concepts accessible to students.
@@ -29,7 +29,7 @@ My goal is to find creative ways to make complex hardware-software concepts acce
 
 #### Tech Stack
 * **Languages:** C++, C, Python, C#, Assembly (x86-64)
-* **Systems:** Linux, TCP/UDP Networking, POSIX Threads, I/O Multiplexing, Virtual Memory
+* **Systems:** Linux, TCP/UDP Networking, POSIX Threads, Virtual Memory
 * **Tools:** Git, Valgrind, GDB, CMake, Plotly, Firebase
 
 #### Let's connect!
